@@ -1,4 +1,4 @@
-[![Awesome](https://awesome.re/badge.svg)](https://github.com/sindresorhus/awesome) ⭐ 541,736 | 🐛 103 | 📅 2026-09-02
+[![Awesome](https://awesome.re/badge.svg)](https://github.com/sindresorhus/awesome) ⭐ 542,338 | 🐛 103 | 📅 2026-09-02
 
 # Awesome Learning with stars
 
@@ -45,7 +45,7 @@ I have been asked by many about my career transformation journey from Manual Tes
 
 # RoadMaps
 
-* [DevOps Roadmap by Milan Milanovic](https://github.com/milanm/DevOps-Roadmap) ⭐ 21,027 | 🐛 11 | 📅 2026-11-23
+* [DevOps Roadmap by Milan Milanovic](https://github.com/milanm/DevOps-Roadmap) ⭐ 21,030 | 🐛 11 | 📅 2026-11-23
 * [QA Roadmap by Anas Fitiani](https://github.com/fityanos/awesome-quality-assurance-roadmap) ⭐ 2,213 | 🐛 9 | 📅 2026-06-04
 * [Threat Modelling Roadmap by Hysn Technologies Inc](https://github.com/hysnsec/awesome-threat-modelling) ⭐ 1,844 | 🐛 26 | 🌐 Dockerfile | 📅 2024-08-02
 * [Roadmap to learn Automation Testing](https://medium.com/@iamfaisalkhatri/how-do-i-switch-from-manual-to-automation-testing-dc726950c3a9)
@@ -58,7 +58,7 @@ I have been asked by many about my career transformation journey from Manual Tes
 
 # Computer Science Courses
 
-* [Computer Science courses with video lectures](https://github.com/Developer-Y/cs-video-courses) ⭐ 84,925 | 🐛 6 | 📅 2026-11-20
+* [Computer Science courses with video lectures](https://github.com/Developer-Y/cs-video-courses) ⭐ 84,948 | 🐛 4 | 📅 2026-11-24
 * [1200 Free Computer Science Courses from the World’s Top Universities](https://www.freecodecamp.org/news/free-courses-top-cs-universities/)
 
 # Programming languages
@@ -66,10 +66,10 @@ I have been asked by many about my career transformation journey from Manual Tes
 <details>
 <summary>Java</summary>
 
-* [Java Design Patterns - Github](https://github.com/iluwatar/java-design-patterns) ⭐ 94,900 | 🐛 155 | 🌐 Java | 📅 2026-10-08
-* [Algorithms in Java](https://github.com/TheAlgorithms/Java) ⭐ 67,316 | 🐛 27 | 🌐 Java | 📅 2026-11-23
-* [Awesome-Java](https://github.com/akullpp/awesome-java) ⭐ 49,620 | 🐛 53 | 📅 2026-09-23
-* [100+ Best System Design Resources for Interview and Learning](https://github.com/javabuddy/best-system-design-resources) ⭐ 4,526 | 🐛 4 | 📅 2026-11-21
+* [Java Design Patterns - Github](https://github.com/iluwatar/java-design-patterns) ⭐ 94,907 | 🐛 155 | 🌐 Java | 📅 2026-10-08
+* [Algorithms in Java](https://github.com/TheAlgorithms/Java) ⭐ 67,327 | 🐛 31 | 🌐 Java | 📅 2026-11-24
+* [Awesome-Java](https://github.com/akullpp/awesome-java) ⭐ 49,634 | 🐛 54 | 📅 2026-09-23
+* [100+ Best System Design Resources for Interview and Learning](https://github.com/javabuddy/best-system-design-resources) ⭐ 4,530 | 🐛 4 | 📅 2026-11-21
 * [Java Best Practices](https://github.com/in28minutes/java-best-practices) ⭐ 1,458 | 🐛 2 | 📅 2023-10-07
 * [30 Days of Java](https://github.com/AaronGalloway/30-Days-Of-Java) ⭐ 173 | 🐛 5 | 🌐 Java | 📅 2021-07-27
 * [Java Roadmap](https://roadmap.sh/java)
@@ -107,7 +107,7 @@ I have been asked by many about my career transformation journey from Manual Tes
 <summary>JavaScript</summary>
 
 * [30 Days Of JavaScript](https://github.com/Asabeneh/30-Days-Of-JavaScript) ⭐ 47,013 | 🐛 366 | 🌐 JavaScript | 📅 2026-08-27
-* [Awesome-JavaScript](https://github.com/sorrycc/awesome-javascript) ⭐ 35,041 | 🐛 43 | 📅 2026-11-22
+* [Awesome-JavaScript](https://github.com/sorrycc/awesome-javascript) ⭐ 35,040 | 🐛 44 | 📅 2026-11-22
 * [JavaScript Roadmap](https://roadmap.sh/javascript)
 * [Beginners Series to JavaScript](https://learn.microsoft.com/en-us/shows/beginners-series-to-javascript/)
 * [JavaScript Certification - freeCodeCamp](https://www.freecodecamp.org/learn/javascript-v9/)
@@ -129,8 +129,8 @@ I have been asked by many about my career transformation journey from Manual Tes
 <details>
 <summary>TypeScript</summary>
 
-* [TypeScript](https://github.com/Microsoft/TypeScript) ⭐ 111,871 | 🐛 5,286 | 🌐 Go | 📅 2026-11-24
-* [Awesome TypeScript](https://github.com/semlinker/awesome-typescript) ⭐ 4,050 | 🐛 147 | 📅 2026-10-03
+* [TypeScript](https://github.com/Microsoft/TypeScript) ⭐ 111,895 | 🐛 5,284 | 🌐 Go | 📅 2026-11-25
+* [Awesome TypeScript](https://github.com/semlinker/awesome-typescript) ⭐ 4,050 | 🐛 148 | 📅 2026-10-03
 * [Awesome TypeScript projects](https://github.com/brookshi/awesome-typescript-projects) ⭐ 903 | 🐛 10 | 🌐 TypeScript | 📅 2023-06-13
 * [TypeScript Tips](https://github.com/jellydn/typescript-tips) ⭐ 441 | 🐛 1 | 📅 2026-11-23
 * [Awesome-TypeScript](https://github.com/ellerbrock/awesome-typescript) ⭐ 77 | 🐛 5 | 📅 2024-06-07
@@ -154,13 +154,13 @@ I have been asked by many about my career transformation journey from Manual Tes
 <details>
 <summary>Python</summary>
 
-* [Awesome Python](https://github.com/vinta/awesome-python) ⭐ 336,721 | 🐛 23 | 🌐 Python | 📅 2026-11-17
-* [30 Days of Python](https://github.com/Asabeneh/30-Days-Of-Python) ⭐ 79,424 | 🐛 248 | 🌐 Python | 📅 2026-09-30
-* [Python CheatSheet](https://github.com/gto76/python-cheatsheet) ⭐ 39,003 | 🐛 2 | 🌐 Python | 📅 2026-07-29
-* [Python CheatSheet](https://github.com/gto76/python-cheatsheet) ⭐ 39,003 | 🐛 2 | 🌐 Python | 📅 2026-07-29
-* [Practical Python Programming](https://github.com/dabeaz-course/practical-python) ⭐ 10,948 | 🐛 3 | 🌐 Python | 📅 2025-12-22
+* [Awesome Python](https://github.com/vinta/awesome-python) ⭐ 336,941 | 🐛 24 | 🌐 Python | 📅 2026-11-17
+* [30 Days of Python](https://github.com/Asabeneh/30-Days-Of-Python) ⭐ 79,485 | 🐛 249 | 🌐 Python | 📅 2026-09-30
+* [Python CheatSheet](https://github.com/gto76/python-cheatsheet) ⭐ 39,013 | 🐛 2 | 🌐 Python | 📅 2026-07-29
+* [Python CheatSheet](https://github.com/gto76/python-cheatsheet) ⭐ 39,013 | 🐛 2 | 🌐 Python | 📅 2026-07-29
+* [Practical Python Programming](https://github.com/dabeaz-course/practical-python) ⭐ 10,949 | 🐛 3 | 🌐 Python | 📅 2025-12-22
 * [Awesome Python Books](https://github.com/junnplus/awesome-python-books) ⭐ 4,323 | 🐛 9 | 📅 2025-07-17
-* [Free Python Books](https://github.com/revolunet/PythonBooks) ⭐ 1,958 | 🐛 8 | 🌐 CSS | 📅 2021-02-03
+* [Free Python Books](https://github.com/revolunet/PythonBooks) ⭐ 1,959 | 🐛 8 | 🌐 CSS | 📅 2021-02-03
 * [Python Roadmap](https://roadmap.sh/python)
 * [Real Python Tutorials](https://realpython.com/)
 * [Learn Python](https://www.learnpython.org/)
@@ -207,9 +207,9 @@ I have been asked by many about my career transformation journey from Manual Tes
 <details>
 <summary>Data Structures & Algorithms</summary>
 
-* [JavaScript Algorithm](https://github.com/trekhleb/javascript-algorithms) ⭐ 196,768 | 🐛 443 | 🌐 JavaScript | 📅 2026-07-26
-* [Laws, Theories, Principles and Patterns for developers and technologists.](https://github.com/dwmkerr/hacker-laws) ⭐ 27,358 | 🐛 154 | 🌐 HTML | 📅 2026-11-20
-* [Awesome Algorithms](https://github.com/tayllan/awesome-algorithms) ⭐ 25,675 | 🐛 0 | 📅 2026-11-16
+* [JavaScript Algorithm](https://github.com/trekhleb/javascript-algorithms) ⭐ 196,765 | 🐛 443 | 🌐 JavaScript | 📅 2026-07-26
+* [Laws, Theories, Principles and Patterns for developers and technologists.](https://github.com/dwmkerr/hacker-laws) ⭐ 27,359 | 🐛 154 | 🌐 HTML | 📅 2026-11-20
+* [Awesome Algorithms](https://github.com/tayllan/awesome-algorithms) ⭐ 25,676 | 🐛 0 | 📅 2026-11-16
 * [DS & A in JavaScript](https://github.com/amejiarosario/dsa.js-data-structures-algorithms-javascript) ⭐ 7,777 | 🐛 8 | 🌐 JavaScript | 📅 2024-01-30
 * [DS & A Problems](https://github.com/mandliya/algorithms_and_data_structures) ⭐ 6,180 | 🐛 171 | 🌐 C++ | 📅 2024-02-06
 * [Algo Deck](https://github.com/teivah/algodeck) ⭐ 5,844 | 🐛 0 | 🌐 HTML | 📅 2025-12-09
@@ -225,12 +225,12 @@ I have been asked by many about my career transformation journey from Manual Tes
 <details>
 <summary>Other Learning Materials </summary>
 
-* [Coding Interview University](https://github.com/jwasham/coding-interview-university) ⭐ 364,881 | 🐛 26 | 📅 2026-11-07
-* [Project based learning](https://github.com/practical-tutorials/project-based-learning) ⭐ 290,351 | 🐛 215 | 🌐 Python | 📅 2026-11-23
-* [The Book of Secret Knowledge](https://github.com/trimstray/the-book-of-secret-knowledge) ⭐ 260,863 | 🐛 187 | 📅 2024-11-19
-* [Tech Interview Handbook](https://github.com/yangshun/tech-interview-handbook) ⭐ 143,623 | 🐛 38 | 🌐 TypeScript | 📅 2026-08-07
-* [Awesome Books](https://github.com/linsa-io/books) ⭐ 7,804 | 🐛 17 | 📅 2026-03-04
-* [Awesome DevTools](https://github.com/devtoolsd/awesome-devtools) ⭐ 692 | 🐛 322 | 📅 2025-10-12
+* [Coding Interview University](https://github.com/jwasham/coding-interview-university) ⭐ 364,987 | 🐛 26 | 📅 2026-11-07
+* [Project based learning](https://github.com/practical-tutorials/project-based-learning) ⭐ 290,413 | 🐛 215 | 🌐 Python | 📅 2026-11-23
+* [The Book of Secret Knowledge](https://github.com/trimstray/the-book-of-secret-knowledge) ⭐ 261,100 | 🐛 187 | 📅 2024-11-19
+* [Tech Interview Handbook](https://github.com/yangshun/tech-interview-handbook) ⭐ 143,644 | 🐛 38 | 🌐 TypeScript | 📅 2026-08-07
+* [Awesome Books](https://github.com/linsa-io/books) ⭐ 7,809 | 🐛 17 | 📅 2026-03-04
+* [Awesome DevTools](https://github.com/devtoolsd/awesome-devtools) ⭐ 693 | 🐛 324 | 📅 2025-10-12
 * [Learn Regex step by step, from zero to advanced.](https://regexlearn.com/)
 * [Learn 25+ Programming Languages by playing games](http://codingame.com)
 
@@ -239,7 +239,7 @@ I have been asked by many about my career transformation journey from Manual Tes
 <details>
 <summary>Free Programming Books </summary>
 
-* [Free Programming Books](https://github.com/EbookFoundation/free-programming-books) ⭐ 402,153 | 🐛 112 | 🌐 Python | 📅 2026-11-24
+* [Free Programming Books](https://github.com/EbookFoundation/free-programming-books) ⭐ 402,223 | 🐛 116 | 🌐 Python | 📅 2026-11-24
 * [Free Tech Books](https://www.freebookcentre.net/)
 * [Programming in Java - An Interdisciplinary approach](https://introcs.cs.princeton.edu/java/home/)
 * [Python Cheat Sheet](https://labex.io/pythoncheatsheet/)
@@ -301,14 +301,14 @@ I have been asked by many about my career transformation journey from Manual Tes
 <details>
 <summary>Free tutorials</summary>
 
-* [system-design-primer](https://github.com/donnemartin/system-design-primer) ⭐ 378,953 | 🐛 644 | 🌐 Python | 📅 2026-09-15
-* [system-design-101](https://github.com/ByteByteGoHq/system-design-101) ⭐ 91,363 | 🐛 70 | 📅 2025-04-04
-* [system-design](https://github.com/karanpratapsingh/system-design) ⭐ 47,010 | 🐛 3 | 📅 2026-10-18
-* [System Design Learning Resources](https://github.com/ashishps1/awesome-system-design-resources) ⭐ 43,561 | 🐛 23 | 🌐 Java | 📅 2026-11-01
-* [Awesome System Design](https://github.com/alexpate/awesome-design-systems) ⭐ 26,426 | 🐛 7 | 📅 2026-11-13
-* [system-design-interview](https://github.com/checkcheckzz/system-design-interview) ⭐ 23,899 | 🐛 28 | 📅 2023-04-03
-* [System Design Resources](https://github.com/InterviewReady/system-design-resources) ⭐ 18,552 | 🐛 2 | 📅 2025-07-16
-* [System Design Preparation](https://github.com/shashank88/system_design) ⭐ 9,299 | 🐛 15 | 📅 2024-05-10
+* [system-design-primer](https://github.com/donnemartin/system-design-primer) ⭐ 379,079 | 🐛 646 | 🌐 Python | 📅 2026-09-15
+* [system-design-101](https://github.com/ByteByteGoHq/system-design-101) ⭐ 91,386 | 🐛 70 | 📅 2025-04-04
+* [system-design](https://github.com/karanpratapsingh/system-design) ⭐ 47,032 | 🐛 4 | 📅 2026-10-18
+* [System Design Learning Resources](https://github.com/ashishps1/awesome-system-design-resources) ⭐ 43,575 | 🐛 24 | 🌐 Java | 📅 2026-11-01
+* [Awesome System Design](https://github.com/alexpate/awesome-design-systems) ⭐ 26,432 | 🐛 8 | 📅 2026-11-13
+* [system-design-interview](https://github.com/checkcheckzz/system-design-interview) ⭐ 23,903 | 🐛 28 | 📅 2023-04-03
+* [System Design Resources](https://github.com/InterviewReady/system-design-resources) ⭐ 18,555 | 🐛 2 | 📅 2025-07-16
+* [System Design Preparation](https://github.com/shashank88/system_design) ⭐ 9,300 | 🐛 15 | 📅 2024-05-10
 * [System Design Roadmap](https://roadmap.sh/system-design)
 * [MIT 16.842 Fundamentals of Systems Engineering](https://www.youtube.com/playlist?list=PLUl4u3cNGP60jIMmB53zl6awCKMnABhYx)
 * [Top 10 Free System Design Courses and Tutorials in 2024](https://medium.com/javarevisited/hello-guys-if-you-are-preparing-for-system-design-interview-or-just-want-to-improve-your-software-7bc0034ac015)
@@ -349,9 +349,9 @@ I have been asked by many about my career transformation journey from Manual Tes
 <details>
 <summary>Software Testing/Test Automation/Blogs and Guides</summary>
 
-* [Awesome-test-automation](https://github.com/atinfo/awesome-test-automation) ⭐ 7,232 | 🐛 180 | 📅 2025-11-28
-* [How they test?](https://github.com/abhivaikar/howtheytest) ⭐ 6,889 | 🐛 5 | 🌐 TypeScript | 📅 2026-11-13
-* [Awesome-Testing](https://github.com/TheJambo/awesome-testing) ⭐ 2,429 | 🐛 7 | 📅 2026-11-21
+* [Awesome-test-automation](https://github.com/atinfo/awesome-test-automation) ⭐ 7,232 | 🐛 183 | 📅 2025-11-28
+* [How they test?](https://github.com/abhivaikar/howtheytest) ⭐ 6,888 | 🐛 5 | 🌐 TypeScript | 📅 2026-11-13
+* [Awesome-Testing](https://github.com/TheJambo/awesome-testing) ⭐ 2,429 | 🐛 14 | 📅 2026-11-21
 * [Free Learning Resources For Software Testers](https://github.com/PaulWaltersDev/FreeLearningResourcesForSoftwareTesters) ⭐ 1,246 | 🐛 6 | 📅 2024-11-13
 * [Manual Testing - Test cases and Templates](https://github.com/mfaisalkhatri/Manual_Testing) ⭐ 501 | 🐛 1 | 📅 2025-08-03
 * [Awesome-Test-Case\_design](https://github.com/Treeify-ai/Awesome-Test-Case-Design/tree/main) ⭐ 45 | 🐛 1 | 📅 2025-09-18
@@ -411,6 +411,8 @@ I have been asked by many about my career transformation journey from Manual Tes
 * [Why is Critical Thinking important in Software Testing](https://medium.com/@iamfaisalkhatri/why-is-critical-thinking-important-in-software-testing-f72444fd3b30)
 * [Why Curiosity Is a QA Engineer’s Strongest Skill](https://medium.com/@iamfaisalkhatri/why-curiosity-is-a-qa-engineers-strongest-skill-7057424612f8)
 * [AI in Software Testing: What Testers Need to Know](https://levelup.gitconnected.com/ai-in-software-testing-what-testers-need-to-know-941900d0d26f?sharedUserId=iamfaisalkhatri)
+* [What 27 merged PRs taught me about testing a Rust rewrite as a black box](https://dev.to/emirmrkaljevic/what-27-merged-prs-taught-me-about-testing-a-rust-rewrite-as-a-black-box-4je4)
+* [What Could Go Wrong When Using AI Agents For Automation Testing?](https://medium.com/@iamfaisalkhatri/what-could-go-wrong-when-using-ai-agents-for-automation-testing-86e009d412f2)
 
 </details>
 
@@ -521,7 +523,7 @@ I have been asked by many about my career transformation journey from Manual Tes
 <summary>Free Tutorials </summary>
 
 * [Git Roadmap](https://roadmap.sh/git-github)
-* [List of Commonly used Git commands](https://github.com/joshnh/Git-Commands) ⭐ 5,466 | 🐛 11 | 📅 2024-10-15
+* [List of Commonly used Git commands](https://github.com/joshnh/Git-Commands) ⭐ 5,465 | 🐛 11 | 📅 2024-10-15
 * [Source Control for Test Automation with Git](https://testautomationu.applitools.com/git-tutorial/)
 * [Git & GitHub FreeCodeCamp Playlist](https://www.youtube.com/playlist?list=PLWKjhJtqVAbkFiqHnNaxpOPhh9tSWMXIF)
 * [Git for Professionals Tutorial - Tools & Concepts for Mastering Version Control with Git](https://www.youtube.com/watch?v=Uszj_k0DGsg)
@@ -547,9 +549,9 @@ I have been asked by many about my career transformation journey from Manual Tes
 <details>
 <Summary>Selenium WebDriver</Summary>
 
-* [Selenium with JavaScript](https://github.com/SeleniumHQ/seleniumhq.github.io/tree/trunk/examples/javascript) ⭐ 1,403 | 🐛 18 | 🌐 HTML | 📅 2026-11-23
-* [Awesome Selenium](https://github.com/christian-bromann/awesome-selenium) ⭐ 1,140 | 🐛 18 | 📅 2026-09-19
-* [Selenium WebDriver example code](https://github.com/mfaisalkhatri/selenium4poc) ⭐ 208 | 🐛 5 | 🌐 Java | 📅 2026-11-23
+* [Selenium with JavaScript](https://github.com/SeleniumHQ/seleniumhq.github.io/tree/trunk/examples/javascript) ⭐ 1,403 | 🐛 17 | 🌐 HTML | 📅 2026-11-24
+* [Awesome Selenium](https://github.com/christian-bromann/awesome-selenium) ⭐ 1,140 | 🐛 20 | 📅 2026-09-19
+* [Selenium WebDriver example code](https://github.com/mfaisalkhatri/selenium4poc) ⭐ 208 | 🐛 3 | 🌐 Java | 📅 2026-11-24
 * [Selenium WebDriver Documentation](https://www.selenium.dev/documentation/)
 * [Selenium Locator Strategies](https://www.selenium.dev/documentation/webdriver/elements/locators/)
 * [Selenium WebDriver with Java](https://testautomationu.applitools.com/selenium-webdriver-tutorial-java/)
@@ -610,8 +612,8 @@ I have been asked by many about my career transformation journey from Manual Tes
 <details>
 <summary>Playwright</summary>
 
-* [Playwright - Github](https://github.com/microsoft/playwright) ⭐ 100,923 | 🐛 79 | 🌐 TypeScript | 📅 2026-11-24
-* [Awesome-Playwright](https://github.com/mxschmitt/awesome-playwright) ⭐ 1,621 | 🐛 18 | 📅 2026-11-17
+* [Playwright - Github](https://github.com/microsoft/playwright) ⭐ 100,998 | 🐛 59 | 🌐 TypeScript | 📅 2026-11-24
+* [Awesome-Playwright](https://github.com/mxschmitt/awesome-playwright) ⭐ 1,622 | 🐛 20 | 📅 2026-11-17
 * [A detailed tutorial on Playwright & Test Runner](https://github.com/ortoniKC/Playwright-Test-Runner) ⭐ 116 | 🐛 3 | 🌐 TypeScript | 📅 2023-02-19
 * [Playwright Documentation - Nodejs](https://playwright.dev/docs/intro)
 * [Playwright Documentation - Java](https://playwright.dev/java/docs/intro)
@@ -625,7 +627,6 @@ I have been asked by many about my career transformation journey from Manual Tes
 * [What is Microsoft Playwright JS?](https://testguild.com/what-is-microsoft-playwright-js/)
 * [Testing Modern Web Apps with Playwright | OD110](https://www.youtube.com/watch?v=sAY9FmBih08)
 * [An End To End Playwright Testing with TypeScript](https://www.youtube.com/watch?v=wawbt1cATsk)
-* [Join Playwright Discord Server](https://discord.com/servers/playwright-807756831384403968)
 * [Playwright TypeScript Advanced Tutorials](https://youtube.com/playlist?list=PLMer2TvhZIw-N5p555hrlW_CLn2iaXfw7\&si=fl9FPJNZvH6d_ZU7)
 * [Getting Started With Microsoft Tool Playwright for Automated Testing](https://dzone.com/articles/getting-started-with-playwright-for-testing)
 * [Playwright Tutorial: Getting Started With Playwright Framework](https://www.testmuai.com/blog/playwright-framework/)
@@ -684,7 +685,7 @@ I have been asked by many about my career transformation journey from Manual Tes
 <details>
 <summary>WebDriverIO</summary>
 
-* [WebdriverIO - Github](https://github.com/webdriverio/webdriverio) ⭐ 9,885 | 🐛 274 | 🌐 TypeScript | 📅 2026-11-22
+* [WebdriverIO - Github](https://github.com/webdriverio/webdriverio) ⭐ 9,886 | 🐛 277 | 🌐 TypeScript | 📅 2026-11-22
 * [WebdriverIO](https://webdriver.io/)
 * [WebDriverIO - YouTube](https://www.youtube.com/watch?v=GAc031zGWTM\&list=PLPO0LFyCaSo3oedws079pCNtppXAZdjv6)
 * [UI Automation with WebdriverIO v7](https://testautomationu.applitools.com/webdriverio-7-tutorial/)
@@ -717,7 +718,7 @@ I have been asked by many about my career transformation journey from Manual Tes
 <details>
 <summary>Selenium Grid</summary>
 
-* [docker-selenium](https://github.com/SeleniumHQ/docker-selenium) ⭐ 8,661 | 🐛 32 | 🌐 Go | 📅 2026-11-24
+* [docker-selenium](https://github.com/SeleniumHQ/docker-selenium) ⭐ 8,662 | 🐛 29 | 🌐 Go | 📅 2026-11-24
 * [Selenium Grid 4](https://www.selenium.dev/documentation/grid/)
 * [Selenium Grid Tutorial: Parallel Testing Guide with Examples](https://www.testmuai.com/blog/selenium-grid-setup-tutorial/)
 * [Parallel Execution of Tests using Selenium Grid 4 with Docker Compose](https://medium.com/@iamfaisalkhatri/parallel-execution-of-tests-using-selenium-grid-4-with-docker-compose-2dc243f4fe8b)
@@ -736,8 +737,8 @@ I have been asked by many about my career transformation journey from Manual Tes
 <details>
 <summary>Demo Websites for Web Automation Testing Practice</summary>
 
-* [OWASP Juice Shop](https://github.com/juice-shop/juice-shop) ⭐ 14,530 | 🐛 5 | 🌐 TypeScript | 📅 2026-11-22
-* [Awesome Sites to Test On](https://github.com/BMayhew/awesome-sites-to-test-on) ⭐ 1,118 | 🐛 1 | 🌐 JavaScript | 📅 2026-11-14
+* [OWASP Juice Shop](https://github.com/juice-shop/juice-shop) ⭐ 14,535 | 🐛 5 | 🌐 TypeScript | 📅 2026-11-22
+* [Awesome Sites to Test On](https://github.com/BMayhew/awesome-sites-to-test-on) ⭐ 1,118 | 🐛 3 | 🌐 JavaScript | 📅 2026-11-24
 * [Live Chat Playground](https://github.com/mfaisalkhatri/live-chat-playground) ⭐ 5 | 🐛 1 | 🌐 TypeScript | 📅 2025-08-03
 * [Demo Websites - AutomationPanda.com](https://automationpanda.com/2021/12/29/want-to-practice-test-automation-try-these-demo-sites/)
 * [The-internet - herokuapp](https://the-internet.herokuapp.com/)
@@ -759,7 +760,8 @@ I have been asked by many about my career transformation journey from Manual Tes
 * [RESTful book - AutomationTesting online](https://automationintesting.online/)
 * [Example SaaS for testing](https://demo-saas.bugbug.io/)
 * [Contact List App](https://thinking-tester-contact-list.herokuapp.com/)
-* [75+ Testing Practice Websites to Master Software QA in 202](https://www.ministryoftesting.com/articles/75-testing-practice-websites-to-master-software-qa-in-2024)
+* [75+ Testing Practice Websites to Master Software QA](https://www.ministryoftesting.com/articles/75-testing-practice-websites-to-master-software-qa-in-2024)
+* [39+ QA Practice Websites](https://qatestingservice.in/resources)
 
 </details>
 
@@ -807,7 +809,7 @@ I have been asked by many about my career transformation journey from Manual Tes
 <details>
 <summary>Keploy</summary>
 
-* [Keploy Open source - Github](https://github.com/keploy/keploy) ⭐ 19,974 | 🐛 782 | 🌐 Go | 📅 2026-11-24
+* [Keploy Open source - Github](https://github.com/keploy/keploy) ⭐ 19,987 | 🐛 784 | 🌐 Go | 📅 2026-11-25
 * [Keploy Official Website](https://keploy.io)
 * [Keploy Official Docs](https://keploy.io/docs/)
 * [Keploy Official Community Blogs](https://keploy.io/blog/community)
@@ -825,7 +827,7 @@ I have been asked by many about my career transformation journey from Manual Tes
 <details>
 <summary>Rest Assured</summary>
 
-* [Rest Assured Usage Guide](https://github.com/rest-assured/rest-assured/wiki/Usage) ⭐ 7,149 | 🐛 548 | 🌐 Java | 📅 2026-11-13
+* [Rest Assured Usage Guide](https://github.com/rest-assured/rest-assured/wiki/Usage) ⭐ 7,148 | 🐛 548 | 🌐 Java | 📅 2026-11-13
 * [Rest Assured Example code](https://github.com/mfaisalkhatri/rest-assured-examples) ⭐ 224 | 🐛 2 | 🌐 Java | 📅 2026-11-16
 * [rest-assured.io](https://rest-assured.io/)
 * [Automating your API tests with REST Assured](https://testautomationu.applitools.com/automating-your-api-tests-with-rest-assured/)
@@ -874,7 +876,7 @@ I have been asked by many about my career transformation journey from Manual Tes
 <details>
 <summary>Playwright</summary>
 
-* [API Testing with Playwright - GitHub](https://github.com/microsoft/playwright/blob/main/docs/src/api-testing-js.md) ⭐ 100,923 | 🐛 79 | 🌐 TypeScript | 📅 2026-11-24
+* [API Testing with Playwright - GitHub](https://github.com/microsoft/playwright/blob/main/docs/src/api-testing-js.md) ⭐ 100,998 | 🐛 59 | 🌐 TypeScript | 📅 2026-11-24
 * [API Testing with Playwright TypeScript](https://www.youtube.com/live/87EIQzJl2AY?si=7GlJTuFpnGIS65mu)
 * [API Testing with Playwright TypeScript - Free Course](https://youtube.com/playlist?list=PLMer2TvhZIw-N5p555hrlW_CLn2iaXfw7\&si=84LDiUmEje7KNQbS)
 * [How to test POST API requests with Playwright Java](https://medium.com/@iamfaisalkhatri/playwright-java-api-testing-how-to-test-post-requests-4c9102d3ab03)
@@ -903,7 +905,7 @@ I have been asked by many about my career transformation journey from Manual Tes
 <details>
 <summary>pytest</summary>
 
-* [pytest-dev/pytest](https://github.com/pytest-dev/pytest) ⭐ 14,740 | 🐛 960 | 🌐 Python | 📅 2026-11-23
+* [pytest-dev/pytest](https://github.com/pytest-dev/pytest) ⭐ 14,751 | 🐛 958 | 🌐 Python | 📅 2026-11-24
 * [awesome-pytest](https://github.com/augustogoulart/awesome-pytest) ⭐ 581 | 🐛 8 | 📅 2026-06-24
 * [Testing using Pytest](https://testautomationu.applitools.com/python-api-testing/chapter1.html)
 * [Automating your API tests using Python and Pytest](https://dev.to/m4rri4nne/automating-your-api-tests-using-python-and-pytest-23cc)
@@ -948,7 +950,7 @@ I have been asked by many about my career transformation journey from Manual Tes
 <details>
 <summary>gRPC</summary>
 
-* [awesome-gRPC](https://github.com/grpc-ecosystem/awesome-grpc) ⭐ 8,383 | 🐛 40 | 📅 2025-10-28
+* [awesome-gRPC](https://github.com/grpc-ecosystem/awesome-grpc) ⭐ 8,382 | 🐛 40 | 📅 2025-10-28
 * [Introduction to gRPC](https://grpc.io/docs/what-is-grpc/introduction/)
 * [gRPC overview](https://learning.postman.com/docs/sending-requests/grpc/grpc-client-overview/)
 * [gRPC - QuickStart](https://grpc.io/docs/languages/java/quickstart/)
@@ -963,7 +965,7 @@ I have been asked by many about my career transformation journey from Manual Tes
 <details>
 <summary>Bruno</summary>
 
-* [bruno - GitHub](https://github.com/usebruno/bruno) ⭐ 48,527 | 🐛 1,994 | 🌐 JavaScript | 📅 2026-11-23
+* [bruno - GitHub](https://github.com/usebruno/bruno) ⭐ 48,545 | 🐛 1,998 | 🌐 JavaScript | 📅 2026-11-24
 * [bruno](https://www.usebruno.com/)
 * [How to Use Bruno for API Testing (Beginner's Guide)](https://apidog.com/blog/bruno-api/)
 
@@ -972,16 +974,16 @@ I have been asked by many about my career transformation journey from Manual Tes
 <details>
 <summary>Tools/Frameworks for API Testing</summary>
 
-* [Hoppscotch - Open-source alternative to Postman, Insomnia)](https://github.com/hoppscotch/hoppscotch) ⭐ 80,925 | 🐛 921 | 🌐 TypeScript | 📅 2026-11-23
-* [Insomnia - The open-source, cross-platform API client for GraphQL, REST, WebSockets, SSE and gRPC. With Cloud, Local and Git storage.](https://github.com/Kong/insomnia) ⭐ 40,183 | 🐛 923 | 🌐 TypeScript | 📅 2026-11-24
-* [HTTPie CLI — modern, user-friendly command-line HTTP client for the API era. JSON support, colors, sessions, downloads, plugins & more.](https://github.com/httpie/cli) ⭐ 38,730 | 🐛 364 | 🌐 Python | 📅 2024-12-17
-* [Hurl, run and test HTTP requests with plain text.](https://github.com/Orange-OpenSource/hurl) ⭐ 19,356 | 🐛 200 | 🌐 Rust | 📅 2026-11-23
-* [Karate DSL](https://github.com/karatelabs/karate) ⭐ 9,011 | 🐛 9 | 🌐 Java | 📅 2026-11-23
-* [xh - Friendly and fast tool for sending HTTP requests](https://github.com/ducaale/xh) ⭐ 8,216 | 🐛 38 | 🌐 Rust | 📅 2026-11-06
+* [Hoppscotch - Open-source alternative to Postman, Insomnia)](https://github.com/hoppscotch/hoppscotch) ⭐ 80,955 | 🐛 924 | 🌐 TypeScript | 📅 2026-11-24
+* [Insomnia - The open-source, cross-platform API client for GraphQL, REST, WebSockets, SSE and gRPC. With Cloud, Local and Git storage.](https://github.com/Kong/insomnia) ⭐ 40,188 | 🐛 923 | 🌐 TypeScript | 📅 2026-11-24
+* [HTTPie CLI — modern, user-friendly command-line HTTP client for the API era. JSON support, colors, sessions, downloads, plugins & more.](https://github.com/httpie/cli) ⭐ 38,735 | 🐛 364 | 🌐 Python | 📅 2024-12-17
+* [Hurl, run and test HTTP requests with plain text.](https://github.com/Orange-OpenSource/hurl) ⭐ 19,359 | 🐛 200 | 🌐 Rust | 📅 2026-11-24
+* [Karate DSL](https://github.com/karatelabs/karate) ⭐ 9,015 | 🐛 9 | 🌐 Java | 📅 2026-11-23
+* [xh - Friendly and fast tool for sending HTTP requests](https://github.com/ducaale/xh) ⭐ 8,224 | 🐛 38 | 🌐 Rust | 📅 2026-11-06
 * [Newman - Commandline collection runner for Postman](https://github.com/postmanlabs/newman) ⭐ 7,279 | 🐛 348 | 🌐 JavaScript | 📅 2026-10-09
-* [Requestly - Free and open-source API Client & Interceptor.](https://github.com/requestly/requestly) ⭐ 6,769 | 🐛 239 | 📅 2026-11-23
-* [schemathesis](https://github.com/schemathesis/schemathesis) ⭐ 3,809 | 🐛 16 | 🌐 Python | 📅 2026-11-23
-* [Restxox](https://github.com/flawiddsouza/Restfox) ⭐ 2,785 | 🐛 31 | 🌐 TypeScript | 📅 2026-11-21
+* [Requestly - Free and open-source API Client & Interceptor.](https://github.com/requestly/requestly) ⭐ 6,768 | 🐛 239 | 📅 2026-11-24
+* [schemathesis](https://github.com/schemathesis/schemathesis) ⭐ 3,813 | 🐛 15 | 🌐 Python | 📅 2026-11-24
+* [Restxox](https://github.com/flawiddsouza/Restfox) ⭐ 2,785 | 🐛 32 | 🌐 TypeScript | 📅 2026-11-21
 
 </details>
 
@@ -1045,7 +1047,7 @@ I have been asked by many about my career transformation journey from Manual Tes
 <summary>Appium</summary>
 
 * [Appium Desktop](https://github.com/appium/appium-desktop) ⚠️ Archived
-* [Appium Inspector](https://github.com/appium/appium-inspector) ⭐ 1,920 | 🐛 21 | 🌐 JavaScript | 📅 2026-11-24
+* [Appium Inspector](https://github.com/appium/appium-inspector) ⭐ 1,920 | 🐛 19 | 🌐 JavaScript | 📅 2026-11-24
 * [Awesome-Appium](https://github.com/SrinivasanTarget/awesome-appium) ⭐ 464 | 🐛 7 | 📅 2026-10-25
 * [Appium Gestures Plugin](https://github.com/AppiumTestDistribution/appium-gestures-plugin) ⭐ 63 | 🐛 13 | 🌐 JavaScript | 📅 2025-12-29
 * [Appium Conference](https://www.youtube.com/playlist?list=PL9Z-JgiTsOYRCcJhDfmKAah9XmAp2b903)
@@ -1113,7 +1115,7 @@ I have been asked by many about my career transformation journey from Manual Tes
 <details>
 <summary>Maestro </summary>
 
-* [Maestro Github](https://github.com/mobile-dev-inc/Maestro) ⭐ 16,495 | 🐛 458 | 🌐 Kotlin | 📅 2026-11-23
+* [Maestro Github](https://github.com/mobile-dev-inc/Maestro) ⭐ 16,507 | 🐛 458 | 🌐 Kotlin | 📅 2026-11-24
 * [Maestro.dev](https://maestro.dev/)
 * [Maestro Documentation](https://docs.maestro.dev/)
 * [Maestro blog](https://maestro.dev/blog)
@@ -1123,7 +1125,7 @@ I have been asked by many about my career transformation journey from Manual Tes
 <details>
 <summary>e2e </summary>
 
-* [e2e Github](https://github.com/e2e-inc/e2e) ⭐ 14,159 | 🐛 125 | 🌐 TypeScript | 📅 2026-11-24
+* [e2e Github](https://github.com/e2e-inc/e2e) ⭐ 14,199 | 🐛 114 | 🌐 TypeScript | 📅 2026-11-24
 * [e2e.com](https://e2e.com/)
 * [e2e Documentation](https://e2e.com/docs)
 * [Mobile Testing with e2e](https://e2e.com/docs/mobile)
@@ -1145,20 +1147,20 @@ I have been asked by many about my career transformation journey from Manual Tes
 <details>
 <summary>Tutorials</summary>
 
-* [API Security Checklist](https://github.com/shieldfy/API-Security-Checklist) ⭐ 23,370 | 🐛 2 | 📅 2026-07-21
-* [Awesome Security](https://github.com/sbilly/awesome-security) ⭐ 15,149 | 🐛 422 | 📅 2026-01-11
-* [Awesome Web Security](https://github.com/qazbnm456/awesome-web-security) ⭐ 14,093 | 🐛 25 | 🌐 Python | 📅 2026-11-02
-* [Awesome Hacking](https://github.com/qazbnm456/awesome-web-security) ⭐ 14,093 | 🐛 25 | 🌐 Python | 📅 2026-11-02
-* [Security Testing Guide](https://github.com/OWASP/wstg/tree/master/document) ⭐ 10,412 | 🐛 12 | 🌐 CSS | 📅 2026-11-23
-* [Awesome Web Hacking](https://github.com/infoslack/awesome-web-hacking) ⭐ 7,366 | 🐛 26 | 📅 2026-10-29
-* [Awesome Appsec](https://github.com/paragonie/awesome-appsec) ⭐ 7,157 | 🐛 45 | 🌐 PHP | 📅 2025-02-22
-* [Cybersecurity for Beginners](https://github.com/microsoft/Security-101) ⭐ 7,068 | 🐛 4 | 🌐 HTML | 📅 2026-08-24
-* [Ultimate DevSecOps library](https://github.com/sottlmarek/DevSecOps) ⭐ 6,970 | 🐛 46 | 📅 2026-08-12
+* [API Security Checklist](https://github.com/shieldfy/API-Security-Checklist) ⭐ 23,372 | 🐛 2 | 📅 2026-07-21
+* [Awesome Security](https://github.com/sbilly/awesome-security) ⭐ 15,149 | 🐛 425 | 📅 2026-01-11
+* [Awesome Web Security](https://github.com/qazbnm456/awesome-web-security) ⭐ 14,096 | 🐛 26 | 🌐 Python | 📅 2026-11-02
+* [Awesome Hacking](https://github.com/qazbnm456/awesome-web-security) ⭐ 14,096 | 🐛 26 | 🌐 Python | 📅 2026-11-02
+* [Security Testing Guide](https://github.com/OWASP/wstg/tree/master/document) ⭐ 10,427 | 🐛 12 | 🌐 CSS | 📅 2026-11-23
+* [Awesome Web Hacking](https://github.com/infoslack/awesome-web-hacking) ⭐ 7,370 | 🐛 26 | 📅 2026-10-29
+* [Awesome Appsec](https://github.com/paragonie/awesome-appsec) ⭐ 7,158 | 🐛 46 | 🌐 PHP | 📅 2025-02-22
+* [Cybersecurity for Beginners](https://github.com/microsoft/Security-101) ⭐ 7,073 | 🐛 4 | 🌐 HTML | 📅 2026-08-24
+* [Ultimate DevSecOps library](https://github.com/sottlmarek/DevSecOps) ⭐ 6,970 | 🐛 48 | 📅 2026-08-12
 * [Awesome-api-security](https://github.com/arainho/awesome-api-security) ⚠️ Archived
 * [awesome-api-security](https://github.com/arainho/awesome-api-security) ⚠️ Archived
-* [Awesome Mobile Security](https://github.com/vaib25vicky/awesome-mobile-security) ⭐ 3,583 | 🐛 17 | 📅 2024-03-01
+* [Awesome Mobile Security](https://github.com/vaib25vicky/awesome-mobile-security) ⭐ 3,584 | 🐛 19 | 📅 2024-03-01
 * [Awesome-DevSecOps](https://github.com/JakobTheDev/awesome-devsecops) ⭐ 1,764 | 🐛 51 | 📅 2024-08-02
-* [Awesome CICD Security](https://github.com/myugan/awesome-cicd-security) ⭐ 851 | 🐛 25 | 📅 2026-09-29
+* [Awesome CICD Security](https://github.com/myugan/awesome-cicd-security) ⭐ 851 | 🐛 26 | 📅 2026-09-29
 * [What is Security Testing?](https://www.hackerone.com/knowledge-center/what-security-testing)
 * [OWASP Top 10](https://owasp.org/www-project-top-ten/)
 * [ZAProxy](https://www.zaproxy.org/)
@@ -1189,7 +1191,7 @@ I have been asked by many about my career transformation journey from Manual Tes
 <details> 
 <summary>Penetration Testing</summary>
 
-* [Collection of Penetration Testing resources](https://github.com/wtsxDev/Penetration-Testing#penetration-testing-resources) ⭐ 2,820 | 🐛 20 | 📅 2023-10-18
+* [Collection of Penetration Testing resources](https://github.com/wtsxDev/Penetration-Testing#penetration-testing-resources) ⭐ 2,819 | 🐛 20 | 📅 2023-10-18
 * [Penetration testing guide](https://www.softwaretestinghelp.com/penetration-testing-guide/)
 * [Pentesterlabs](https://pentesterlab.com/)
 * [The Beginner’s Guide to API Hacking - DANA EPP'S BLOG](https://danaepp.com/beginners-guide-to-api-hacking)
@@ -1272,7 +1274,7 @@ I have been asked by many about my career transformation journey from Manual Tes
 <details> 
 <summary>K6</summary>
 
-* [Grafana K6](https://github.com/grafana/k6) ⭐ 32,387 | 🐛 756 | 🌐 Go | 📅 2026-11-23
+* [Grafana K6](https://github.com/grafana/k6) ⭐ 32,400 | 🐛 758 | 🌐 Go | 📅 2026-11-24
 * [Awesome-k6](https://github.com/grafana/awesome-k6) ⭐ 788 | 🐛 6 | 📅 2026-10-30
 * [Performance Testing with K6](https://github.com/cajames/performance-testing-with-k6) ⭐ 98 | 🐛 0 | 🌐 JavaScript | 📅 2023-03-12
 * [Beginner’s Guide to Load Testing with k6](https://medium.com/swlh/beginners-guide-to-load-testing-with-k6-85ec614d2f0d)
@@ -1300,7 +1302,7 @@ I have been asked by many about my career transformation journey from Manual Tes
 <details>
 <summary>JMeter</summary>
 
-* [JMeter-Github](https://github.com/apache/jmeter) ⭐ 9,611 | 🐛 998 | 🌐 Java | 📅 2026-11-21
+* [JMeter-Github](https://github.com/apache/jmeter) ⭐ 9,613 | 🐛 998 | 🌐 Java | 📅 2026-11-21
 * [Awesome-JMeter](https://github.com/aliesbelik/awesome-jmeter) ⭐ 811 | 🐛 1 | 🌐 HTML | 📅 2026-11-10
 * [JMeter Maven Plugin](https://github.com/jmeter-maven-plugin/jmeter-maven-plugin) ⭐ 439 | 🐛 21 | 🌐 Java | 📅 2025-01-03
 * [Jeter Documentation](https://jmeter.apache.org/)
@@ -1316,7 +1318,7 @@ I have been asked by many about my career transformation journey from Manual Tes
 <details>
 <summary>Google Lighthouse</summary>
 
-* [Lighthouse - GitHub](https://github.com/GoogleChrome/lighthouse) ⭐ 31,195 | 🐛 434 | 🌐 JavaScript | 📅 2026-11-20
+* [Lighthouse - GitHub](https://github.com/GoogleChrome/lighthouse) ⭐ 31,200 | 🐛 434 | 🌐 JavaScript | 📅 2026-11-20
 * [What Is Google Lighthouse and How to Use It?](https://www.elegantthemes.com/blog/wordpress/what-is-google-lighthouse-and-how-to-use-it)
 * [Introduction to Chrome Lighthouse](https://www.freecodecamp.org/news/introduction-to-chrome-lighthouse/)
 
@@ -1378,7 +1380,7 @@ I have been asked by many about my career transformation journey from Manual Tes
 * [What is Visual Regression Testing?](https://applitools.com/blog/visual-regression-testing/)
 * [What Is Visual Regression Testing: A Detailed Guide](https://www.testmuai.com/learning-hub/visual-regression-testing)
 * [Visual Testing](https://www.tpointtech.com/visual-testing)
-* [Awesome-Visual-Regression-Testing](https://github.com/mojoaxel/awesome-regression-testing) ⭐ 2,430 | 🐛 37 | 📅 2026-10-02
+* [Awesome-Visual-Regression-Testing](https://github.com/mojoaxel/awesome-regression-testing) ⭐ 2,431 | 🐛 37 | 📅 2026-10-02
 * [Top 10 Visual Testing Tools](https://applitools.com/blog/top-10-visual-testing-tools/)
 * [Complete Guide of 15 Visual Testing Tools: Features, Benefits & Prices](https://www.functionize.com/automated-testing/visual-testing-tools)
 * [Visual Regression Testing what, why and how](https://medium.com/loftbr/visual-regression-testing-eb74050f3366)
@@ -1449,7 +1451,7 @@ I have been asked by many about my career transformation journey from Manual Tes
 <details>
 <summary>SQL/MySQL Tutorials</summary>
 
-* [Awesome MySQL](https://github.com/shlomi-noach/awesome-mysql) ⭐ 2,619 | 🐛 33 | 🌐 Python | 📅 2026-10-19
+* [Awesome MySQL](https://github.com/shlomi-noach/awesome-mysql) ⭐ 2,619 | 🐛 35 | 🌐 Python | 📅 2026-11-24
 * [Awesome SQL](https://github.com/danhuss/awesome-sql) ⭐ 456 | 🐛 46 | 📅 2026-04-25
 * [SQL Roadmap](https://roadmap.sh/sql)
 * [SQL Tutorial - SQLTutorial.org](https://www.sqltutorial.org/)
@@ -1482,7 +1484,7 @@ I have been asked by many about my career transformation journey from Manual Tes
 <details>
 <summary>MongoDB Tutorials</summary>
 
-* [Awesome MongoDB](https://github.com/ramnes/awesome-mongodb) ⭐ 2,684 | 🐛 26 | 📅 2026-11-06
+* [Awesome MongoDB](https://github.com/ramnes/awesome-mongodb) ⭐ 2,684 | 🐛 28 | 📅 2026-11-06
 * [MongoDB Tutorial - MongoDB.com](https://www.mongodb.com/docs/manual/tutorial/)
 * [MongoDB Tutorial - MongoDBtutorial.org](https://www.mongodbtutorial.org/)
 * [MongoDB Tutorial - W3resource.com](https://www.w3resource.com/mongodb/nosql.php)
@@ -1509,7 +1511,7 @@ I have been asked by many about my career transformation journey from Manual Tes
 <details>
 <summary>Postgres Tutorials</summary>
 
-* [Awesome Postgres](https://github.com/dhamaniasad/awesome-postgres) ⭐ 12,197 | 🐛 147 | 📅 2026-11-05
+* [Awesome Postgres](https://github.com/dhamaniasad/awesome-postgres) ⭐ 12,199 | 🐛 149 | 📅 2026-11-05
 * [Postgres Roadmap](https://roadmap.sh/postgresql-dba)
 * [Postgres Tutorial - Postgresql.org](https://www.postgresql.org/docs/online-resources/)
 * [Postgres Tutorial - neon.com](https://neon.com/postgresql/tutorial)
@@ -1537,20 +1539,20 @@ I have been asked by many about my career transformation journey from Manual Tes
 <details>
 <summary>Learning Materials</summary>
 
-* [DevOps Exercises](https://github.com/bregman-arie/devops-exercises) ⭐ 86,921 | 🐛 59 | 🌐 Python | 📅 2025-12-27
-* [Awesome Scalability](https://github.com/binhnguyennus/awesome-scalability) ⭐ 75,995 | 🐛 34 | 📅 2026-01-04
-* [90 Days Of DevOps](https://github.com/MichaelCade/90DaysOfDevOps) ⭐ 30,934 | 🐛 12 | 🌐 Shell | 📅 2026-06-24
-* [Awesome Kubernetes](https://github.com/ramitsurana/awesome-kubernetes) ⭐ 16,144 | 🐛 108 | 🌐 Shell | 📅 2026-10-31
+* [DevOps Exercises](https://github.com/bregman-arie/devops-exercises) ⭐ 86,929 | 🐛 59 | 🌐 Python | 📅 2025-12-27
+* [Awesome Scalability](https://github.com/binhnguyennus/awesome-scalability) ⭐ 76,019 | 🐛 35 | 📅 2026-01-04
+* [90 Days Of DevOps](https://github.com/MichaelCade/90DaysOfDevOps) ⭐ 30,942 | 🐛 12 | 🌐 Shell | 📅 2026-06-24
+* [Awesome Kubernetes](https://github.com/ramitsurana/awesome-kubernetes) ⭐ 16,142 | 🐛 110 | 🌐 Shell | 📅 2026-10-31
 * [A curated list of Site Reliability and Production Engineering resources](https://github.com/dastergon/awesome-sre) ⭐ 13,798 | 🐛 122 | 📅 2025-08-28
-* [A collection of Linux Sysadmin Test Questions and Answers](https://github.com/trimstray/test-your-sysadmin-skills) ⭐ 11,913 | 🐛 20 | 📅 2024-11-19
+* [A collection of Linux Sysadmin Test Questions and Answers](https://github.com/trimstray/test-your-sysadmin-skills) ⭐ 11,911 | 🐛 20 | 📅 2024-11-19
 * [DevOps Guide](https://github.com/Tikam02/DevOps-Guide) ⭐ 9,383 | 🐛 11 | 🌐 HTML | 📅 2026-05-22
-* [Awesome DevSecOps](https://github.com/devsecops/awesome-devsecops) ⭐ 5,520 | 🐛 103 | 📅 2024-05-11
-* [awesome-devops](https://github.com/wmariuss/awesome-devops) ⭐ 4,468 | 🐛 19 | 🌐 JavaScript | 📅 2026-11-23
-* [veriqta/DEVOPS-WORLD](https://github.com/veriqta/DEVOPS-WORLD) ⭐ 3,548 | 🐛 0 | 📅 2026-11-06
-* [Learning DevOps](https://github.com/Pradumnasaraf/DevOps) ⭐ 3,286 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-20
+* [Awesome DevSecOps](https://github.com/devsecops/awesome-devsecops) ⭐ 5,523 | 🐛 103 | 📅 2024-05-11
+* [awesome-devops](https://github.com/wmariuss/awesome-devops) ⭐ 4,471 | 🐛 1 | 🌐 JavaScript | 📅 2026-11-24
+* [veriqta/DEVOPS-WORLD](https://github.com/veriqta/DEVOPS-WORLD) ⭐ 3,549 | 🐛 0 | 📅 2026-11-06
+* [Learning DevOps](https://github.com/Pradumnasaraf/DevOps) ⭐ 3,285 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-20
 * [DevOps and IT Cheat-Sheet Collection](https://github.com/sk3pp3r/cheat-sheet-pdf) ⭐ 2,464 | 🐛 1 | 🌐 HTML | 📅 2025-05-25
-* [Cloud DevOps Learning Resources](https://github.com/ahmedtariq01/Cloud-DevOps-Learning-Resources) ⭐ 2,052 | 🐛 1 | 📅 2024-06-24
-* [Awesome-CIandCD](https://github.com/cicdops/awesome-ciandcd) ⭐ 2,017 | 🐛 39 | 📅 2026-04-14
+* [Cloud DevOps Learning Resources](https://github.com/ahmedtariq01/Cloud-DevOps-Learning-Resources) ⭐ 2,053 | 🐛 1 | 📅 2024-06-24
+* [Awesome-CIandCD](https://github.com/cicdops/awesome-ciandcd) ⭐ 2,017 | 🐛 40 | 📅 2026-04-14
 * [Lets-DevOps/awesome-learning](https://github.com/Lets-DevOps/awesome-learning) ⭐ 1,661 | 🐛 10 | 📅 2026-09-17
 * [DevOps - Step by Step](https://github.com/MohamedRadwan-DevOps/devops-step-by-step) ⭐ 1,130 | 🐛 0 | 🌐 JavaScript | 📅 2026-03-10
 * [DevOps Books](https://github.com/DevOps-Projects-Ideas/DevOps-Books) ⭐ 746 | 🐛 0 | 📅 2024-09-25
@@ -1623,7 +1625,7 @@ I have been asked by many about my career transformation journey from Manual Tes
 <details>
 <summary>Jenkins</summary>
 
-* [ssbostan/jenkins-tutorial](https://github.com/ssbostan/jenkins-tutorial) ⭐ 360 | 🐛 3 | 📅 2024-05-30
+* [ssbostan/jenkins-tutorial](https://github.com/ssbostan/jenkins-tutorial) ⭐ 361 | 🐛 3 | 📅 2024-05-30
 * [Installing Jenkins](https://www.jenkins.io/doc/book/installing/)
 * [Jenkins Tutorials](https://www.jenkins.io/doc/tutorials/)
 * [Jenkins Best Practices](https://www.jenkins.io/doc/book/using/best-practices/)
@@ -1651,13 +1653,13 @@ I have been asked by many about my career transformation journey from Manual Tes
 <details>
 <summary>Docker</summary>
 
-* [Awesome Docker Compose](https://github.com/docker/awesome-compose) ⭐ 46,756 | 🐛 439 | 🌐 HTML | 📅 2026-11-19
-* [Docke Compose GitHub](https://github.com/docker/compose) ⭐ 39,011 | 🐛 118 | 🌐 Go | 📅 2026-11-23
-* [veggiemonk/awesome-docker](https://github.com/veggiemonk/awesome-docker) ⭐ 37,289 | 🐛 96 | 📅 2026-11-18
-* [Docker Cheat Sheet - GitHub](https://github.com/wsargent/docker-cheat-sheet) ⭐ 22,558 | 🐛 7 | 📅 2024-12-31
+* [Awesome Docker Compose](https://github.com/docker/awesome-compose) ⭐ 46,758 | 🐛 439 | 🌐 HTML | 📅 2026-11-19
+* [Docke Compose GitHub](https://github.com/docker/compose) ⭐ 39,038 | 🐛 114 | 🌐 Go | 📅 2026-11-25
+* [veggiemonk/awesome-docker](https://github.com/veggiemonk/awesome-docker) ⭐ 37,291 | 🐛 97 | 📅 2026-11-18
+* [Docker Cheat Sheet - GitHub](https://github.com/wsargent/docker-cheat-sheet) ⭐ 22,557 | 🐛 7 | 📅 2024-12-31
 * [Docker Labs](https://github.com/docker-archive-public/docker.labs) ⚠️ Archived
 * [DockerLabs - Getting Started with Docker](https://github.com/collabnix/dockerlabs) ⭐ 8,041 | 🐛 29 | 🌐 JavaScript | 📅 2026-11-09
-* [Docker Curriculum GitHub](https://github.com/prakhar1989/docker-curriculum) ⭐ 6,126 | 🐛 23 | 🌐 CSS | 📅 2026-10-23
+* [Docker Curriculum GitHub](https://github.com/prakhar1989/docker-curriculum) ⭐ 6,127 | 🐛 23 | 🌐 CSS | 📅 2026-10-23
 * [Learning Docker](https://github.com/willitscale/learning-docker) ⭐ 111 | 🐛 2 | 🌐 PHP | 📅 2019-10-24
 * [Docker](https://www.youtube.com/@DockerInc)
 * [Docker Roadmap](https://roadmap.sh/docker)
@@ -1677,7 +1679,7 @@ I have been asked by many about my career transformation journey from Manual Tes
 * [Docker Compose Documentation](https://docs.docker.com/get-started/workshop/08_using_compose/)
 * [Docker Tutorial for Beginners – Introduction & Getting Started](https://spacelift.io/blog/docker-tutorial)
 * [Docker Cheat Sheet - Linux Journey](https://linuxjourney.org/cheat-sheets/docker)
-* [Docker Cheat Sheet - Docker](https://docs.docker.com/get-started/docker_cheatsheet.pdf)
+* [Docker Cheat Sheet](https://computingforgeeks.com/docker-cheat-sheet/)
 * [Docker Cheat Sheet - Dockerlabs](https://dockerlabs.collabnix.com/docker/cheatsheet/)
 * [Docker Cheat Sheet – 36 Docker CLI Commands Spacelift.io](https://spacelift.io/blog/docker-commands-cheat-sheet)
 * [The Docker Handbook - Freecodecamp.org](https://www.freecodecamp.org/news/the-docker-handbook/)
@@ -1702,9 +1704,9 @@ I have been asked by many about my career transformation journey from Manual Tes
 <details>
 <summary>Linux</summary>
 
-* [How to Secure a Linux Server](https://github.com/imthenachoman/How-To-Secure-A-Linux-Server) ⭐ 32,094 | 🐛 34 | 📅 2026-09-07
+* [How to Secure a Linux Server](https://github.com/imthenachoman/How-To-Secure-A-Linux-Server) ⭐ 32,096 | 🐛 35 | 📅 2026-09-07
 * [Awesome Linux Software](https://github.com/luong-komorebi/Awesome-Linux-Software) ⚠️ Archived
-* [Free Linux Basics - KodeKloud](https://github.com/kodekloudhub/linux-basics-course) ⭐ 2,109 | 🐛 18 | 📅 2024-07-18
+* [Free Linux Basics - KodeKloud](https://github.com/kodekloudhub/linux-basics-course) ⭐ 2,110 | 🐛 18 | 📅 2024-07-18
 * [Linux Journey - Tutorials and lessons to learn Linux](https://linuxjourney.org/)
 * [LinuxZoo - Learn Linux](https://linuxzoo.net/)
 * [How to Use Vim – Tutorial for Beginners](https://www.freecodecamp.org/news/vim-beginners-guide/)
@@ -1724,7 +1726,7 @@ I have been asked by many about my career transformation journey from Manual Tes
 <details>
 <summary>Terraform</summary>
 
-* [awesome-tf](https://github.com/shuaibiyy/awesome-tf) ⭐ 6,688 | 🐛 30 | 📅 2026-11-16
+* [awesome-tf](https://github.com/shuaibiyy/awesome-tf) ⭐ 6,688 | 🐛 30 | 📅 2026-11-24
 * [Infrastructure as code - Terraform Tutorials](https://github.com/Artemmkin/infrastructure-as-code-tutorial/blob/master/docs/05-terraform.md) ⭐ 2,302 | 🐛 11 | 📅 2022-11-19
 * [Awesome Terraform - Azure](https://github.com/Azure/awesome-terraform) ⚠️ Archived
 * [Terraform Tutorials](https://developer.hashicorp.com/terraform/tutorials)
@@ -1813,7 +1815,7 @@ I have been asked by many about my career transformation journey from Manual Tes
 <details>
 <summary>Learning Materials </summary>
 
-* [Awesome Agile](https://github.com/lorabv/awesome-agile) ⭐ 1,500 | 🐛 15 | 📅 2024-08-10
+* [Awesome Agile](https://github.com/lorabv/awesome-agile) ⭐ 1,501 | 🐛 15 | 📅 2024-08-10
 * [What is Agile?](https://www.coursera.org/articles/what-is-agile-a-beginners-guide)
 * [Agile Software blogs by Mike Cohn](https://www.mountaingoatsoftware.com/blog)
 * [Agile Software Guide - Martin Fowler](https://martinfowler.com/agile.html)
@@ -1888,7 +1890,7 @@ I have been asked by many about my career transformation journey from Manual Tes
 <details>
 <summary>JUnit</summary>
 
-* [Junit 5 - GitHub](https://github.com/junit-team/junit-framework) ⭐ 7,064 | 🐛 115 | 🌐 Java | 📅 2026-11-24
+* [Junit 5 - GitHub](https://github.com/junit-team/junit-framework) ⭐ 7,064 | 🐛 114 | 🌐 Java | 📅 2026-11-24
 * [JUnit 5 - Documentation](https://junit.org/)
 * [JUnit 5 Tutorial](https://testautomationu.applitools.com/junit5-tutorial/)
 * [Beginner’s Guide to JUnit 5](https://medium.com/@iamfaisalkhatri/beginners-guide-to-junit-5-7756286cd4be)
@@ -1907,7 +1909,7 @@ I have been asked by many about my career transformation journey from Manual Tes
 <details>
 <summary>TestNG</summary>
 
-* [TestNG GitHub repo](https://github.com/testng-team/testng) ⭐ 2,058 | 🐛 153 | 🌐 Java | 📅 2026-11-23
+* [TestNG GitHub repo](https://github.com/testng-team/testng) ⭐ 2,059 | 🐛 145 | 🌐 Java | 📅 2026-11-24
 * [TestNG Eclipse Plugin](https://github.com/testng-team/testng-eclipse) ⭐ 198 | 🐛 69 | 🌐 Java | 📅 2026-11-21
 * [TestNG documentation](https://testng.org/)
 * [Test Automation University - Introduction to TestNG](https://testautomationu.applitools.com/introduction-to-testng/)
@@ -1964,15 +1966,15 @@ I have been asked by many about my career transformation journey from Manual Tes
 <details>
 <summary>AI</summary>
 
-* [LLM Course - Roadmaps + Notebooks - GitHub](https://github.com/mlabonne/llm-course) ⭐ 85,192 | 🐛 92 | 📅 2026-02-05
-* [AI Agents for Beginners](https://github.com/microsoft/ai-agents-for-beginners) ⭐ 80,867 | 🐛 3 | 🌐 Jupyter Notebook | 📅 2026-11-17
-* [AI for Beginners](https://github.com/microsoft/ai-for-beginners) ⭐ 71,212 | 🐛 12 | 🌐 Jupyter Notebook | 📅 2026-11-15
-* [LocalAI](https://github.com/mudler/LocalAI) ⭐ 50,516 | 🐛 217 | 🌐 Go | 📅 2026-11-23
-* [Data Science for Beginners](https://github.com/microsoft/Data-Science-For-Beginners) ⭐ 38,127 | 🐛 29 | 🌐 Jupyter Notebook | 📅 2026-10-21
-* [Promptfoo - Test your prompts, agents, and RAGs. AI Red teaming, pentesting, and vulnerability scanning for LLMs.](https://github.com/promptfoo/promptfoo) ⭐ 27,597 | 🐛 1,029 | 🌐 TypeScript | 📅 2026-11-24
+* [LLM Course - Roadmaps + Notebooks - GitHub](https://github.com/mlabonne/llm-course) ⭐ 85,211 | 🐛 92 | 📅 2026-02-05
+* [AI Agents for Beginners](https://github.com/microsoft/ai-agents-for-beginners) ⭐ 80,912 | 🐛 3 | 🌐 Jupyter Notebook | 📅 2026-11-17
+* [AI for Beginners](https://github.com/microsoft/ai-for-beginners) ⭐ 71,239 | 🐛 12 | 🌐 Jupyter Notebook | 📅 2026-11-15
+* [LocalAI](https://github.com/mudler/LocalAI) ⭐ 50,525 | 🐛 226 | 🌐 Go | 📅 2026-11-24
+* [Data Science for Beginners](https://github.com/microsoft/Data-Science-For-Beginners) ⭐ 38,139 | 🐛 29 | 🌐 Jupyter Notebook | 📅 2026-10-21
+* [Promptfoo - Test your prompts, agents, and RAGs. AI Red teaming, pentesting, and vulnerability scanning for LLMs.](https://github.com/promptfoo/promptfoo) ⭐ 27,638 | 🐛 1,039 | 🌐 TypeScript | 📅 2026-11-25
 * [IoT for Beginners](https://github.com/microsoft/IoT-For-Beginners) ⭐ 17,212 | 🐛 4 | 🌐 Jupyter Notebook | 📅 2026-05-26
-* [Learn AI Engineering](https://github.com/ashishps1/learn-ai-engineering) ⭐ 6,251 | 🐛 9 | 📅 2026-02-05
-* [AI Engineer Portfolio Projects](https://github.com/landedjobs/ai-engineer-portfolio-projects) ⭐ 101 | 🐛 0 | 📅 2026-11-17
+* [Learn AI Engineering](https://github.com/ashishps1/learn-ai-engineering) ⭐ 6,254 | 🐛 9 | 📅 2026-02-05
+* [AI Engineer Portfolio Projects](https://github.com/landedjobs/ai-engineer-portfolio-projects) ⭐ 103 | 🐛 0 | 📅 2026-11-17
 * [AI Engineer Interview](https://github.com/landedjobs/awesome-ai-engineer-interview) ⭐ 52 | 🐛 1 | 📅 2026-11-17
 * [AI System Design Interview](https://github.com/landedjobs/ai-system-design-interview) ⭐ 3 | 🐛 0 | 📅 2026-11-17
 * [AI Engineer Roadmap](https://roadmap.sh/ai-engineer)
@@ -2008,14 +2010,14 @@ I have been asked by many about my career transformation journey from Manual Tes
 <details>
 <summary>Machine Learning</summary>
 
-* [Machine Learning for Beginners](https://github.com/microsoft/ML-For-Beginners) ⭐ 92,433 | 🐛 28 | 🌐 Jupyter Notebook | 📅 2026-11-07
-* [Awesome Machine Learning](https://github.com/josephmisiti/awesome-machine-learning) ⭐ 74,897 | 🐛 40 | 🌐 Python | 📅 2026-11-23
-* [100 Days of ML Code](https://github.com/Avik-Jain/100-Days-Of-ML-Code) ⭐ 52,075 | 🐛 68 | 📅 2023-12-29
-* [Made with ML](https://github.com/GokuMohandas/Made-With-ML) ⭐ 50,149 | 🐛 25 | 🌐 Jupyter Notebook | 📅 2026-03-04
-* [ML from Scratch](https://github.com/eriklindernoren/ML-From-Scratch) ⭐ 33,427 | 🐛 82 | 🌐 Python | 📅 2023-10-15
-* [Applied ML](https://github.com/eugeneyan/applied-ml) ⭐ 30,958 | 🐛 12 | 📅 2024-07-18
+* [Machine Learning for Beginners](https://github.com/microsoft/ML-For-Beginners) ⭐ 92,461 | 🐛 28 | 🌐 Jupyter Notebook | 📅 2026-11-07
+* [Awesome Machine Learning](https://github.com/josephmisiti/awesome-machine-learning) ⭐ 74,904 | 🐛 40 | 🌐 Python | 📅 2026-11-23
+* [100 Days of ML Code](https://github.com/Avik-Jain/100-Days-Of-ML-Code) ⭐ 52,080 | 🐛 68 | 📅 2023-12-29
+* [Made with ML](https://github.com/GokuMohandas/Made-With-ML) ⭐ 50,159 | 🐛 25 | 🌐 Jupyter Notebook | 📅 2026-03-04
+* [ML from Scratch](https://github.com/eriklindernoren/ML-From-Scratch) ⭐ 33,440 | 🐛 82 | 🌐 Python | 📅 2023-10-15
+* [Applied ML](https://github.com/eugeneyan/applied-ml) ⭐ 30,961 | 🐛 12 | 📅 2024-07-18
 * [ML Algorithms](https://github.com/rushter/MLAlgorithms) ⭐ 11,184 | 🐛 9 | 🌐 Python | 📅 2026-11-16
-* [mlcourse.ai](https://github.com/Yorko/mlcourse.ai) ⭐ 10,808 | 🐛 2 | 🌐 Python | 📅 2026-09-03
+* [mlcourse.ai](https://github.com/Yorko/mlcourse.ai) ⭐ 10,810 | 🐛 2 | 🌐 Python | 📅 2026-09-03
 * [Machine Learning Tools in JavaScript](https://github.com/mljs/ml) ⭐ 2,720 | 🐛 27 | 🌐 JavaScript | 📅 2024-10-21
 * [A collection of papers and resources about the utilization of large language models (LLMs) in software testing.](https://github.com/LLM-Testing/LLM4SoftwareTesting) ⭐ 532 | 🐛 1 | 📅 2024-01-10
 * [MLOps Roadmap](https://roadmap.sh/mlops)
@@ -2029,4 +2031,4 @@ I have been asked by many about my career transformation journey from Manual Tes
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-24._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-25._
